@@ -18,7 +18,7 @@ and tracks applications across job platforms.
 </div>
 
 **Contents:** [What it does](#what-it-does) · [Screenshots](#screenshots) · [Architecture](#architecture) ·
-[Quickstart](#quickstart) · [Project layout](#project-layout) · [Limitations](#limitations) · [Docs](#docs)
+[Quickstart](#quickstart) · [Project layout](#project-layout) · [Limitations](#limitations) · [Docs](#docs) · [Team](#team)
 
 ## What it does
 
@@ -133,7 +133,9 @@ docs/
 | [docs/research/LiteratureReview.html](docs/research/LiteratureReview.html) | Literature review |
 | [docs/SkillGraph_Functional_Test_Cases.xlsx](docs/SkillGraph_Functional_Test_Cases.xlsx) | Functional test cases |
 
----
-<p align="center">
-  Created with ♥ by ftaakash — SkillGraph v2.5
-</p>
+## Team
+
+SkillGraph is a team project by:
+
+- [ftaakash](https://github.com/ftaakash)
+- [Nakulraj-23](https://github.com/Nakulraj-23)
